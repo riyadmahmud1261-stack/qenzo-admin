@@ -195,44 +195,12 @@ var cats=[
  {id:5,name:'পোশাক',icon:'👕',fee:30,on:true},{id:6,name:'বাসা ভাড়া',icon:'🏠',fee:150,on:true},
  {id:7,name:'জমি ও ফ্ল্যাট',icon:'🏢',fee:300,on:true},{id:8,name:'চাকরি',icon:'💼',fee:100,on:true},
  {id:9,name:'কৃষি',icon:'🌾',fee:40,on:false},{id:10,name:'অন্যান্য',icon:'📦',fee:30,on:true}];
-var ads=[
- {id:101,title:'iPhone 13 — 128GB, ব্যাটারি হেলথ ৮৯%',cat:'মোবাইল',icon:'📱',price:48500,seller:'রাকিব হাসান',area:'মির্জাপুর, টাঙ্গাইল',when:'২ ঘণ্টা আগে',status:'pending',fee:50,paid:'bKash'},
- {id:102,title:'Samsung Galaxy A54 — প্রায় নতুন',cat:'মোবাইল',icon:'📱',price:26500,seller:'তানভীর আহমেদ',area:'টাঙ্গাইল সদর',when:'৫ ঘণ্টা আগে',status:'pending',fee:50,paid:'Nagad'},
- {id:103,title:'Honda CB Hornet 160R — ২০২২ মডেল',cat:'গাড়ি ও বাইক',icon:'🏍️',price:158000,seller:'শাকিল খান',area:'গাজীপুর',when:'আজ সকালে',status:'pending',fee:200,paid:'bKash'},
- {id:104,title:'২ রুমের বাসা ভাড়া — ফ্যামিলির জন্য',cat:'বাসা ভাড়া',icon:'🏠',price:8500,seller:'মিসেস রুমা',area:'মির্জাপুর, টাঙ্গাইল',when:'গতকাল',status:'pending',fee:150,paid:'Rocket'},
- {id:105,title:'HP EliteBook ল্যাপটপ — Core i5, 16GB RAM',cat:'ইলেকট্রনিক্স',icon:'💻',price:32000,seller:'আরিফুল ইসলাম',area:'ঢাকা, মিরপুর',when:'গতকাল',status:'live',fee:60,paid:'bKash',feat:true},
- {id:106,title:'কাঠের ডাইনিং টেবিল — ৬ চেয়ারসহ',cat:'ফার্নিচার',icon:'🛋️',price:14500,seller:'নাসরিন আক্তার',area:'টাঙ্গাইল সদর',when:'২ দিন আগে',status:'live',fee:80,paid:'Nagad'},
- {id:107,title:'Toyota Corolla 2015 — CNG করা',cat:'গাড়ি ও বাইক',icon:'🚗',price:1350000,seller:'হাবিবুর রহমান',area:'ঢাকা, উত্তরা',when:'৩ দিন আগে',status:'live',fee:200,paid:'bKash',feat:true},
- {id:108,title:'শীতের জ্যাকেট — সাইজ L, একবার পরা',cat:'পোশাক',icon:'🧥',price:1200,seller:'সুমাইয়া জান্নাত',area:'মির্জাপুর, টাঙ্গাইল',when:'৩ দিন আগে',status:'live',fee:30,paid:'bKash'}];
+var ads=[];
 /* সাইন-আপের সময় জমা হওয়া কাস্টমার তথ্য (ডেমো) — পুরো তথ্য শুধু অ্যাডমিন দেখবে, পাবলিক সাইটে কখনো নয় */
-var users=[
- {id:1,name:'রাকিব হাসান',phone:'01700-000421',email:'demo.customerrakibhasan@example.com',district:'টাঙ্গাইল',area:'মির্জাপুর',ads:6,sales:4,ver:'phone+email',banned:false,joined:'১২ নভেম্বর ২০২৬',method:'Google দিয়ে সাইন-আপ',lastActive:'আজ, দুপুর ১২:৪৫',note:''},
- {id:2,name:'তানভীর আহমেদ',phone:'01700-000907',email:'demo.customertanvirahmed@example.com',district:'টাঙ্গাইল',area:'টাঙ্গাইল সদর',ads:3,sales:2,ver:'phone',banned:false,joined:'৩ ডিসেম্বর ২০২৬',method:'ইমেইল + OTP',lastActive:'আজ, সকাল ১১:২০',note:'ইমেইল যাচাই এখনো বাকি — বিজ্ঞাপন অনুমোদনের আগে যাচাই করতে বলা হয়েছে।'},
- {id:3,name:'নাসরিন আক্তার',phone:'01700-000233',email:'demo.customernasrinakter@example.com',district:'টাঙ্গাইল',area:'টাঙ্গাইল সদর',ads:9,sales:7,ver:'phone+email+nid',banned:false,joined:'২১ অক্টোবর ২০২৬',method:'Facebook দিয়ে সাইন-আপ',lastActive:'গতকাল, রাত ৯:১০',note:'বিশ্বস্ত বিক্রেতা — সব যাচাই সম্পূর্ণ।'},
- {id:4,name:'শাকিল খান',phone:'01700-000678',email:'demo.customershakilkhan@example.com',district:'গাজীপুর',area:'গাজীপুর সদর',ads:2,sales:1,ver:'phone',banned:false,joined:'৮ ডিসেম্বর ২০২৬',method:'ইমেইল + OTP',lastActive:'গতকাল, বিকাল ৫:৩০',note:''},
- {id:5,name:'আরিফুল ইসলাম',phone:'01700-000110',email:'demo.customerarifulislam@example.com',district:'ঢাকা',area:'মিরপুর',ads:12,sales:9,ver:'phone+email+nid',banned:false,joined:'১৫ সেপ্টেম্বর ২০২৬',method:'Google দিয়ে সাইন-আপ',lastActive:'আজ, সকাল ৯:০৫',note:''},
- {id:6,name:'অজানা অ্যাকাউন্ট',phone:'01700-000555',email:'demo.customerfreeofferbd@example.com',district:'—',area:'দেওয়া হয়নি',ads:4,sales:0,ver:'none',banned:true,joined:'২০ ডিসেম্বর ২০২৬',method:'ইমেইল + OTP',lastActive:'২ দিন আগে',note:'⚠️ অগ্রিম টাকা চেয়ে ব্লক করার অভিযোগ (R-29) ও “ফ্রি iPhone” বিজ্ঞাপনের রিপোর্ট (R-31)। ব্যান করা হয়েছে — তথ্য তদন্তের জন্য রাখা আছে।'},
- {id:7,name:'মিসেস রুমা',phone:'01700-000864',email:'demo.customerrumabegum@example.com',district:'টাঙ্গাইল',area:'মির্জাপুর',ads:1,sales:0,ver:'phone+email',banned:false,joined:'১৮ ডিসেম্বর ২০২৬',method:'ইমেইল + OTP',lastActive:'আজ, দুপুর ১:১৫',note:''},
- {id:8,name:'কামরুল হাসান',phone:'01700-000317',email:'demo.customerkamrulhasan@example.com',district:'ঢাকা',area:'মিরপুর',ads:0,sales:0,ver:'phone+email',banned:false,joined:'২৯ নভেম্বর ২০২৬',method:'Google দিয়ে সাইন-আপ',lastActive:'গতকাল, সন্ধ্যা ৭:৪০',note:'বিক্রেতা ফোন না ধরায় সাপোর্ট টিকিট T-86 খুলেছেন।'},
- {id:9,name:'সুমাইয়া জান্নাত',phone:'01700-000452',email:'demo.customersumaiyajannat@example.com',district:'টাঙ্গাইল',area:'মির্জাপুর',ads:2,sales:1,ver:'phone+email',banned:false,joined:'৫ নভেম্বর ২০২৬',method:'Facebook দিয়ে সাইন-আপ',lastActive:'২ দিন আগে',note:''},
- {id:10,name:'হাবিবুর রহমান',phone:'01700-000789',email:'demo.customerhabiburrahman@example.com',district:'ঢাকা',area:'উত্তরা',ads:3,sales:2,ver:'phone+email+nid',banned:false,joined:'২ অক্টোবর ২০২৬',method:'ইমেইল + OTP',lastActive:'৩ দিন আগে',note:''}];
-try{var savedNotes=JSON.parse(localStorage.getItem('qenzo_admin_notes')||'{}');users.forEach(function(u){if(savedNotes[u.id]!=null)u.note=savedNotes[u.id]})}catch(e){}
-var sales=[
- {id:'S-1042',buyer:'মেহেদী হাসান',seller:'রাকিব হাসান',product:'Redmi Note 12',price:15800,when:'আজ, দুপুর ১২:৪০',status:'সম্পন্ন'},
- {id:'S-1041',buyer:'ফারহানা ইয়াসমিন',seller:'নাসরিন আক্তার',product:'সোফা সেট (৫ সিট)',price:22000,when:'আজ, সকাল ১০:১৫',status:'সম্পন্ন'},
- {id:'S-1040',buyer:'কামরুল হাসান',seller:'আরিফুল ইসলাম',product:'Dell মনিটর 24"',price:11500,when:'গতকাল',status:'সম্পন্ন'},
- {id:'S-1039',buyer:'সাকিব আল হাসান',seller:'শাকিল খান',product:'Yamaha FZS বাইক',price:185000,when:'গতকাল',status:'ডেলিভারি বাকি'},
- {id:'S-1038',buyer:'রুমানা আক্তার',seller:'সুমাইয়া জান্নাত',product:'জামদানি শাড়ি',price:6500,when:'২ দিন আগে',status:'সম্পন্ন'},
- {id:'S-1037',buyer:'ইমরান হোসেন',seller:'হাবিবুর রহমান',product:'Toyota Axio 2016',price:1580000,when:'৪ দিন আগে',status:'সম্পন্ন'}];
-var tickets=[
- {id:'T-88',from:'তানভীর আহমেদ',topic:'বিজ্ঞাপনের ফি দিলাম, এখনো প্রকাশ হয়নি',msg:'ভাই, Nagad-এ ৳৫০ পাঠিয়েছি সকালে। বিজ্ঞাপনটা এখনো পেন্ডিং দেখাচ্ছে, একটু দেখবেন?',when:'১ ঘণ্টা আগে',status:'open',priority:'high',reply:''},
- {id:'T-87',from:'মিসেস রুমা',topic:'বাসা ভাড়ার বিজ্ঞাপনে ছবি বদলাতে চাই',msg:'আমার বিজ্ঞাপনের প্রথম ছবিটা ভুল উঠেছে। কীভাবে বদলাবো?',when:'৩ ঘণ্টা আগে',status:'open',priority:'normal',reply:''},
- {id:'T-86',from:'কামরুল হাসান',topic:'বিক্রেতা ফোন ধরছে না',msg:'মনিটরের বিক্রেতাকে দুই দিন ধরে পাচ্ছি না। টাকা আগেই পাঠিয়ে দিয়েছি।',when:'গতকাল',status:'open',priority:'high',reply:''},
- {id:'T-85',from:'নাসরিন আক্তার',topic:'ফিচার্ড বিজ্ঞাপন কতদিন থাকে?',msg:'ফিচার্ড প্যাকেজ নিলে বিজ্ঞাপন কতদিন উপরে থাকবে?',when:'২ দিন আগে',status:'closed',reply:'ফিচার্ড বিজ্ঞাপন ৭ দিন হোমপেজের উপরে থাকে। ধন্যবাদ!'}];
-var reports=[
- {id:'R-31',target:'বিজ্ঞাপন #৯৭ — “ফ্রি iPhone”',by:'রাকিব হাসান',against:'অজানা অ্যাকাউন্ট',reason:'সন্দেহজনক / প্রতারণা মনে হচ্ছে',when:'২ ঘণ্টা আগে',status:'open'},
- {id:'R-30',target:'বিজ্ঞাপন #৯৪ — ডুপ্লিকেট পোস্ট',by:'নাসরিন আক্তার',against:'শাকিল খান',reason:'একই বিজ্ঞাপন বারবার দেওয়া',when:'গতকাল',status:'open',priority:'high'},
- {id:'R-29',target:'ইউজার “অজানা অ্যাকাউন্ট”',by:'আরিফুল ইসলাম',against:'অজানা অ্যাকাউন্ট',reason:'অগ্রিম টাকা চেয়ে ব্লক করে',when:'২ দিন আগে',status:'done'}];
+var users=[];
+var sales=[];
+var tickets=[];
+var reports=[];
 
 /* settings (saved) */
 var settings={commission:5,featured:199,premium:499,siteName:'QENZO',tagline:'আপনার এলাকার কেনাবেচা, সহজে ও নিরাপদে',banner:'বিজ্ঞাপন দিন, ক্রেতা পান — সারা বাংলাদেশে',announce:'🎉 QENZO-তে স্বাগতম! প্রথম বিজ্ঞাপনে ফিচার্ড প্যাকেজে ছাড়',color:'#02a570',footerText:'QENZO — নিরাপদ কেনাবেচায় আপনার পাশে',announceOn:true};
@@ -298,55 +266,38 @@ function show(t){cur=t;if(t==='users')selectedUserId=null;renderNav();({dash:vDa
 function rerenderCur(){({dash:vDash,ads:vAds,users:vUsers,fraud:vFraud,support:vSupport,reports:vReports})[cur]&&({dash:vDash,ads:vAds,users:vUsers,fraud:vFraud,support:vSupport,reports:vReports})[cur]()}
 function commOf(s){return Math.round(s.price*settings.commission/100)}
 function totalComm(){return sales.reduce(function(a,s){return a+commOf(s)},0)}
-function todayComm(){return commOf(sales[0])+commOf(sales[1])}
+function todayComm(){return 0}
 
 /* ---------- dashboard ---------- */
 function vDash(){
- var catCount={};ads.forEach(function(a){catCount[a.cat]=(catCount[a.cat]||0)+1});
- var maxC=Math.max.apply(null,Object.values(catCount).concat([1]));
- var days=[['শনি',1240],['রবি',980],['সোম',1510],['মঙ্গল',1320],['বুধ',1890],['বৃহঃ',1640],['আজ',todayComm()]];
- var maxD=Math.max.apply(null,days.map(function(d){return d[1]}));
- $('main').innerHTML='<h2>ড্যাশবোর্ড</h2><p class="lead">QENZO-র আজকের অবস্থা এক নজরে</p>'
+ $('main').innerHTML='<h2>ড্যাশবোর্ড</h2><p class="lead">সব হিসাব জিরো থেকে শুরু — কাস্টমার ও বিজ্ঞাপন এলে এখানেই দেখাবে</p>'
  +'<div class="stats">'
- +stat(bn(1248+users.length),'মোট ইউজার')+stat(bn(342+ads.length),'মোট বিজ্ঞাপন')
- +'<div class="stat hot"><div class="n">'+bn(pendCount())+'</div><div class="t">অনুমোদনের অপেক্ষায়</div></div>'
- +stat(taka(todayComm()),'আজকের কমিশন আয়')
- +stat(taka(38450+totalComm()),'এই মাসের কমিশন')+stat(taka(126800+totalComm()),'মোট কমিশন আয়')
- +stat(bn(sales.length+214),'মোট সেল সম্পন্ন')+stat(bn(openTickets()),'খোলা সাপোর্ট টিকিট')
+ +stat(bn(users.length),'মোট কাস্টমার')+stat(bn(ads.length),'মোট বিজ্ঞাপন')
+ +stat(bn(pendCount()),'অনুমোদনের অপেক্ষায়')+stat(taka(todayComm()),'আজকের কমিশন')
+ +stat(taka(totalComm()),'এই মাসের কমিশন')+stat(taka(totalComm()),'মোট কমিশন')
+ +stat(bn(sales.length),'মোট সেল')+stat(bn(openTickets()),'খোলা সাপোর্ট টিকিট')
  +'</div>'
  +'<div class="quick">'
- +'<button onclick="show(\'ads\')"><b>'+bn(pendCount())+'টি</b>⏳ বিজ্ঞাপন অনুমোদন বাকি →</button>'
- +'<button onclick="show(\'support\')"><b>'+bn(openTickets())+'টি</b>🎧 খোলা সাপোর্ট টিকিট →</button>'
- +'<button onclick="show(\'reports\')"><b>'+bn(openReports())+'টি</b>🚩 রিপোর্ট দেখা বাকি →</button>'
- +'<button onclick="show(\'ready\')"><b>✅</b>সম্পূর্ণতা চেকলিস্ট →</button></div>'
- +'<div class="grid2"><div class="card"><h3>ক্যাটাগরি অনুযায়ী বিজ্ঞাপন</h3>'
- +Object.keys(catCount).map(function(c){return '<div class="bar-row"><span>'+c+'</span><div class="bar"><i style="width:'+Math.round(catCount[c]/maxC*100)+'%"></i></div><b>'+bn(catCount[c])+'</b></div>'}).join('')
- +'</div><div class="card"><h3>প্রতিদিনের কমিশন আয় (৳)</h3><div class="days">'
- +days.map(function(d){return '<div class="day"><div>'+bn(d[1])+'</div><i style="height:'+Math.round(d[1]/maxD*78)+'px"></i>'+d[0]+'</div>'}).join('')
- +'</div></div></div>'
- +'<div class="card"><h3>সাম্প্রতিক সেল</h3>'+sales.slice(0,3).map(saleRow).join('')
- +'<button class="btn2 small" onclick="show(\'sales\')">সব সেল দেখুন →</button></div>'
- +'<div class="card"><h3>🕐 সাম্প্রতিক অ্যাক্টিভিটি</h3>'
- +'<div class="act-line">🧾 সর্বশেষ সেল: <b>'+esc(sales[0].product)+'</b> — '+taka(sales[0].price)+' ('+esc(sales[0].when)+')</div>'
- +(pendCount()?'<div class="act-line">⏳ অনুমোদনের অপেক্ষায়: <b>'+bn(pendCount())+'টি বিজ্ঞাপন</b></div>':'<div class="act-line">✅ কোনো বিজ্ঞাপন অনুমোদনের অপেক্ষায় নেই</div>')
- +(openTickets()?'<div class="act-line">🎧 খোলা সাপোর্ট টিকিট: <b>'+bn(openTickets())+'টি</b></div>':'<div class="act-line">✅ সব সাপোর্ট টিকিটের সমাধান হয়েছে</div>')
- +(openReports()?'<div class="act-line">🚩 দেখা বাকি রিপোর্ট: <b>'+bn(openReports())+'টি</b></div>':'<div class="act-line">✅ সব রিপোর্টের সমাধান হয়েছে</div>')
- +'<div class="act-line">🔐 আজ OTP পাঠানো: <b>'+bn(otpCfg.usedToday)+' / '+bn(otpCfg.dailyCap)+'</b> · যাচাই সফল '+bn(otpCfg.verifiedToday)+'টি</div>'
- +'</div>';
+ +'<button onclick="show(\'ads\')"><b>'+bn(pendCount())+'টি</b>📢 বিজ্ঞাপন →</button>'
+ +'<button onclick="show(\'users\')"><b>'+bn(users.length)+' জন</b>👥 কাস্টমার →</button>'
+ +'<button onclick="show(\'cats\')"><b>'+bn(cats.length)+'টি</b>🗂️ ক্যাটাগরি →</button>'
+ +'<button onclick="show(\'support\')"><b>'+bn(openTickets())+'টি</b>🎧 সাপোর্ট →</button></div>'
+ +'<div class="card empty">এখনো কিছু নেই<br><span class="meta">নতুন কাস্টমার, বিজ্ঞাপন বা সেল এলে এখানে দেখাবে। টাকা দিয়ে দেওয়া (ফিচার্ড) বিজ্ঞাপন সবার আগে থাকবে।</span></div>';
 }
 function stat(n,t){return '<div class="stat"><div class="n">'+n+'</div><div class="t">'+t+'</div></div>'}
 function saleRow(s){return '<div class="item" style="margin-bottom:12px"><div class="thumb">🧾</div><div class="grow"><b>'+esc(s.product)+' <span class="pill p-ok">'+esc(s.status)+'</span></b><div class="meta">ক্রেতা: '+esc(s.buyer)+' · বিক্রেতা: '+esc(s.seller)+'<br>'+esc(s.when)+' · দাম <span class="price">'+taka(s.price)+'</span> · আপনার কমিশন <b style="display:inline;color:var(--green)">'+taka(commOf(s))+'</b> ('+bn(settings.commission)+'%)</div></div></div>'}
 
 /* ---------- ads ---------- */
-var adFilter='pending',adQuery='';
+var adFilter='pending',adQuery='',adCat='সব';
 function vAds(){
- var list=ads.filter(function(a){return (adFilter==='all'||a.status===adFilter)&&a.title.toLowerCase().indexOf(adQuery.toLowerCase())>-1});
- $('main').innerHTML='<h2>বিজ্ঞাপন ব্যবস্থাপনা</h2><p class="lead">ফি পরিশোধের পর অনুমোদন দিলেই বিজ্ঞাপন মূল সাইটে প্রকাশ হবে</p>'
+ var list=ads.filter(function(a){return (adFilter==='all'||a.status===adFilter)&&(adCat==='সব'||a.cat===adCat)&&a.title.toLowerCase().indexOf(adQuery.toLowerCase())>-1}).sort(function(x,y){return (y.feat?1:0)-(x.feat?1:0)});
+ $('main').innerHTML='<h2>বিজ্ঞাপন ব্যবস্থাপনা</h2><p class="lead">ক্যাটাগরি বেছে নিন — টাকা দিয়ে দেওয়া (⭐ ফিচার্ড) বিজ্ঞাপন সবার আগে থাকবে</p>'
+ +'<div class="seg" style="margin:0 0 10px">'+['সব'].concat(cats.filter(function(c){return c.on}).map(function(c){return c.name})).map(function(c){return '<button class="small '+(adCat===c?'btn':'ghost')+'" onclick="adCat=\''+c+'\';vAds()">'+c+'</button>'}).join('')+'</div>'
  +'<input class="search" placeholder="🔍 বিজ্ঞাপন খুঁজুন…" value="'+esc(adQuery)+'" oninput="adQuery=this.value;vAdsKeep()">'
  +'<div class="actions" style="margin:0 0 12px">'
  +[['pending','⏳ অপেক্ষমাণ ('+bn(pendCount())+')'],['live','✅ প্রকাশিত'],['rejected','↩️ বাতিল'],['all','সব']].map(function(f){return '<button class="small '+(adFilter===f[0]?'btn':'ghost')+'" onclick="adFilter=\''+f[0]+'\';vAds()">'+f[1]+'</button>'}).join('')
  +'</div>'
- +(list.length?list.map(adCard).join(''):'<div class="card empty">এখানে কোনো বিজ্ঞাপন নেই 🎉</div>');
+ +(list.length?list.map(adCard).join(''):'<div class="card empty">এখনো কিছু নেই — নতুন বিজ্ঞাপন এলে এখানে দেখাবে</div>');
 }
 function vAdsKeep(){var v=adQuery;vAds();var i=document.querySelector('.search');i.focus();i.setSelectionRange(v.length,v.length)}
 function adCard(a){
@@ -407,7 +358,7 @@ function vUsers(){
   var okF=userFilter==='all'||(userFilter==='flagged'&&reportsAgainst(u).length>0)||(userFilter==='banned'&&u.banned)||(userFilter==='unverified'&&u.ver==='none');
   return okQ&&okF});
  $('main').innerHTML='<h2>কাস্টমার</h2><p class="lead">সাইন-আপের সব তথ্য এখানে জমা থাকে — যেকোনো কাস্টমারে চাপ দিলেই তার পুরো ডিটেইলস, সমস্যা ও অ্যাক্টিভিটি দেখতে পাবেন</p>'
- +'<div class="note">🔒 <b>গোপনীয়তা:</b> নাম, ফোন, ইমেইল, লোকেশন — এই পুরো তথ্য <b>শুধু আপনি (অ্যাডমিন)</b> দেখবেন। পাবলিক ওয়েবসাইটে কখনো দেখানো হবে না। কেউ প্রতারণা করলে এই জমা তথ্য দিয়েই তাকে শনাক্ত করে ব্যবস্থা নেওয়া যাবে।<br>⚠️ এখনকার কাস্টমারগুলো <b>ডেমো নমুনা তথ্য</b> (আসল মানুষের তথ্য নয়) — আসল সাইন-আপের তথ্য সার্ভার চালু হলে সার্ভারেই সুরক্ষিতভাবে জমা হবে, এই পেজের কোডে নয়।</div>'
+ +'<div class="note">🔒 <b>গোপনীয়তা:</b> নাম, ফোন, ইমেইল, লোকেশন — এই পুরো তথ্য <b>শুধু আপনি (অ্যাডমিন)</b> দেখবেন। পাবলিক ওয়েবসাইটে কখনো দেখানো হবে না। কেউ প্রতারণা করলে এই জমা তথ্য দিয়েই তাকে শনাক্ত করে ব্যবস্থা নেওয়া যাবে।<br>এখন কাস্টমার <b>০ জন</b> — যারা সাইন-আপ করবে, শুধু তারাই এখানে আসবে।</div>'
  +'<input class="search" placeholder="🔍 নাম / ফোন নম্বর / ইমেইল / এলাকা দিয়ে খুঁজুন…" value="'+esc(userQuery)+'" oninput="userQuery=this.value;vUsersKeep()">'
  +'<div class="actions" style="margin:0 0 12px">'
  +[['all','সব কাস্টমার ('+bn(users.length)+')'],['flagged','🚩 রিপোর্ট আছে'],['banned','🚫 ব্যান'],['unverified','⚠️ যাচাই হয়নি']].map(function(f){return '<button class="small '+(userFilter===f[0]?'btn':'ghost')+'" onclick="userFilter=\''+f[0]+'\';vUsers()">'+f[1]+'</button>'}).join('')
@@ -419,7 +370,7 @@ function vUsers(){
   +'<div class="meta">'+verPill(u.ver)+'<br>📱 '+esc(maskPhone(u.phone))+' · ✉️ '+esc(u.email)+'<br>📍 '+esc(u.area)+', '+esc(u.district)+' · সাইন-আপ: '+esc(u.joined)+'<br>বিজ্ঞাপন '+bn(u.ads)+'টি · সেল '+bn(u.sales)+'টি · টিকিট '+bn(ticketsOf(u).length)+'টি · তার বিরুদ্ধে রিপোর্ট '+bn(reportsAgainst(u).length)+'টি</div>'
   +'<div class="actions"><button class="btn small" onclick="openCustomer('+u.id+')">👤 পুরো ডিটেইলস দেখুন</button>'
   +'<button class="small '+(u.banned?'btn2':'danger')+'" onclick="banUser('+u.id+')">'+(u.banned?'ব্যান তুলুন':'🚫 ব্যান করুন')+'</button></div>'
-  +'</div></div></div>'}).join(''):'<div class="card empty">এই খোঁজে কোনো কাস্টমার পাওয়া যায়নি</div>');
+  +'</div></div></div>'}).join(''):'<div class="card empty">এখনো কিছু নেই — কাস্টমার এলে এখানে দেখাবে</div>');
 }
 function vUsersKeep(){var v=userQuery;vUsers();var i=document.querySelector('.search');if(i){i.focus();i.setSelectionRange(v.length,v.length)}}
 function banUser(id){var u=userById(id);u.banned=!u.banned;toast(u.banned?'🚫 '+u.name+'-কে ব্যান করা হয়েছে — তার তথ্য তদন্তের জন্য জমা থাকবে':u.name+'-এর ব্যান তোলা হয়েছে');rerenderCur()}
@@ -499,7 +450,7 @@ function vFraud(){
   if(!q)return reportsAgainst(u).length>0||u.banned||u.ver==='none';
   return (u.name+' '+u.email+' '+u.phone.replace(/[-\s]/g,'')+' '+u.area+' '+u.district).toLowerCase().indexOf(q)>-1});
  $('main').innerHTML='<h2>🕵️ প্রতারণা তদন্ত</h2><p class="lead">ফোন নম্বর, ইমেইল বা নাম দিয়ে খুঁজলেই সেই কাস্টমারের সব বিজ্ঞাপন, রিপোর্ট ও টিকিট এক জায়গায়</p>'
- +'<div class="note">🔒 সাইন-আপের সময় জমা হওয়া নাম, ফোন, ইমেইল ও লোকেশন শুধু আপনার অ্যাডমিন প্যানেলেই থাকে — <b>পাবলিক সাইটে কখনো নয়</b>। কেউ প্রতারণা করলে এই তথ্য দিয়েই তাকে ধরে ব্যবস্থা (ব্যান/সতর্কতা) নিতে পারবেন, প্রয়োজনে প্রমাণসহ কর্তৃপক্ষকেও জানাতে পারবেন।<br>⚠️ এখন <b>ডেমো নমুনা তথ্য</b> দেখানো হচ্ছে — আসল তথ্য সার্ভারে সুরক্ষিতভাবে থাকবে।</div>'
+ +'<div class="note">🔒 সাইন-আপের সময় জমা হওয়া নাম, ফোন, ইমেইল ও লোকেশন শুধু আপনার অ্যাডমিন প্যানেলেই থাকে — <b>পাবলিক সাইটে কখনো নয়</b>। কেউ প্রতারণা করলে এই তথ্য দিয়েই তাকে ধরে ব্যবস্থা (ব্যান/সতর্কতা) নিতে পারবেন, প্রয়োজনে প্রমাণসহ কর্তৃপক্ষকেও জানাতে পারবেন।<br>এখন কাস্টমার <b>০ জন</b> — আসল কাস্টমার এলে তবেই এখানে তথ্য আসবে।</div>'
  +'<input class="search" placeholder="🔍 ফোন নম্বর / ইমেইল / নাম লিখে খুঁজুন…" value="'+esc(fraudQuery)+'" oninput="fraudQuery=this.value;vFraudKeep()">'
  +'<p class="lead">'+(q?'খোঁজের ফলাফল: '+bn(list.length)+' জন':'⚠️ নজরে রাখার মতো অ্যাকাউন্ট (রিপোর্ট আছে / ব্যান / যাচাই হয়নি): '+bn(list.length)+' জন')+'</p>'
  +(list.length?list.map(function(u){var r=riskOf(u);
@@ -510,7 +461,7 @@ function vFraud(){
   +(u.note?'<div class="reply">📝 '+esc(u.note)+'</div>':'')
   +'<div class="actions"><button class="btn small" onclick="openCustomer('+u.id+')">🕵️ পুরো তদন্ত ফাইল খুলুন</button>'
   +'<button class="small '+(u.banned?'btn2':'danger')+'" onclick="banUser('+u.id+')">'+(u.banned?'ব্যান তুলুন':'🚫 ব্যান করুন')+'</button></div>'
-  +'</div></div></div>'}).join(''):'<div class="card empty">এই তথ্যে কোনো কাস্টমার পাওয়া যায়নি — নম্বর/ইমেইল ঠিক আছে কিনা দেখুন</div>');
+  +'</div></div></div>'}).join(''):'<div class="card empty">এখনো কিছু নেই</div>');
 }
 function vFraudKeep(){var v=fraudQuery;vFraud();var i=document.querySelector('.search');if(i){i.focus();i.setSelectionRange(v.length,v.length)}}
 
@@ -567,13 +518,13 @@ function vSales(){
  var list=sales.filter(function(x){return (saleFilter==='all'||x.status===saleFilter)&&(x.product+' '+x.buyer+' '+x.seller+' '+x.id).toLowerCase().indexOf(saleQuery.toLowerCase())>-1});
  $('main').innerHTML='<h2>সেল ও কমিশন</h2><p class="lead">কে কী কিনলো, আপনি কত কমিশন পেলেন — সব হিসাব</p>'
  +'<div class="stats">'+stat(taka(todayComm()),'আজকের কমিশন')
- +stat(taka(38450+totalComm()),'এই মাসের কমিশন')+stat(taka(126800+totalComm()),'মোট কমিশন')
+ +stat(taka(totalComm()),'এই মাসের কমিশন')+stat(taka(totalComm()),'মোট কমিশন')
  +stat(bn(settings.commission)+'%','কমিশনের হার')+'</div>'
  +'<input class="search" placeholder="🔍 পণ্য / ক্রেতা / বিক্রেতা খুঁজুন…" value="'+esc(saleQuery)+'" oninput="saleQuery=this.value;vSalesKeep()">'
  +'<div class="actions" style="margin:0 0 12px">'
  +[['all','সব সেল'],['সম্পন্ন','✅ সম্পন্ন'],['ডেলিভারি বাকি','🚚 ডেলিভারি বাকি']].map(function(f){return '<button class="small '+(saleFilter===f[0]?'btn':'ghost')+'" onclick="saleFilter=\''+f[0]+'\';vSales()">'+f[1]+'</button>'}).join('')
  +'<button class="btn2 small" onclick="downloadSales()">⬇️ হিসাব ডাউনলোড (CSV)</button></div>'
- +'<div class="card">'+(list.length?list.map(saleRow).join(''):'<div class="empty">এই খোঁজে কোনো সেল নেই</div>')+'</div>';
+ +'<div class="card">'+(list.length?list.map(saleRow).join(''):'<div class="empty">এখনো কিছু নেই — সেল হলে এখানে হিসাব আসবে</div>')+'</div>';
 }
 function vSalesKeep(){var v=saleQuery;vSales();var i=document.querySelector('.search');if(i){i.focus();i.setSelectionRange(v.length,v.length)}}
 function downloadSales(){
@@ -596,14 +547,14 @@ function prioPill(t){if(t.status!=='open')return '';return t.priority==='high'?'
 function useCanned(id,i){var ta=$('rep-'+id);if(ta){ta.value=cannedReplies[i][1];ta.focus();toast('রেডি উত্তর বসানো হয়েছে — চাইলে বদলে পাঠান')}}
 function vSupport(){
  var sorted=tickets.slice().sort(function(a,b){return (a.status==='open'?0:1)-(b.status==='open'?0:1)||((a.priority==='high'?0:1)-(b.priority==='high'?0:1))});
- $('main').innerHTML='<h2>সাপোর্ট টিকিট</h2><p class="lead">কাস্টমারের সমস্যায় এখান থেকে উত্তর দিন — জরুরি টিকিট সবার আগে · গড় উত্তর ~১২ মিনিট (ডেমো)</p>'
- +sorted.map(function(t){
+ $('main').innerHTML='<h2>সাপোর্ট টিকিট</h2><p class="lead">কাস্টমারের সমস্যায় এখান থেকে উত্তর দিন — জরুরি টিকিট সবার আগে</p>'
+ +(sorted.length?sorted.map(function(t){
   return '<div class="card"><b>'+esc(t.topic)+' '+(t.status==='open'?'<span class="pill p-pend">খোলা</span>':'<span class="pill p-ok">সমাধান হয়েছে</span>')+prioPill(t)+'</b>'
   +'<div class="meta">'+esc(t.id)+' · কাস্টমার: '+custLink(t.from)+' · '+esc(t.when)+'</div><p style="margin:8px 0">'+esc(t.msg)+'</p>'
   +(userByName(t.from)?'<div class="actions" style="margin:0 0 8px"><button class="btn2 small" onclick="openCustomer('+userByName(t.from).id+')">👤 এই কাস্টমারের পুরো ডিটেইলস</button></div>':'')
   +(t.reply?'<div class="reply"><b>আপনার উত্তর:</b><br>'+esc(t.reply).replace(/\n/g,'<br>')+'</div>':'')
   +(t.status==='open'?'<div class="meta" style="margin:8px 0 4px">⚡ রেডি উত্তর (এক চাপে বসবে, ফ্রি):</div><div class="seg">'+cannedReplies.map(function(c,i){return '<button type="button" class="ghost small" onclick="useCanned(\''+t.id+'\','+i+')">'+c[0]+'</button>'}).join('')+'</div><textarea id="rep-'+t.id+'" placeholder="উত্তর লিখুন…"></textarea><div class="actions"><button class="btn small" onclick="replyTicket(\''+t.id+'\')">উত্তর পাঠান</button><button class="ghost small" onclick="closeTicket(\''+t.id+'\')">সমাধান হয়েছে ✓</button><button class="warn small" onclick="togglePrio(\''+t.id+'\')">'+(t.priority==='high'?'জরুরি বন্ধ করুন':'🔴 জরুরি করুন')+'</button></div>':'<div class="actions"><button class="btn2 small" onclick="reopenTicket(\''+t.id+'\')">↩️ আবার খুলুন</button></div>')
-  +'</div>'}).join('');
+  +'</div>'}).join(''):'<div class="card empty">এখনো কিছু নেই — কাস্টমার সমস্যা জানালে টিকিট এখানে আসবে</div>');
 }
 function replyTicket(id){var t=tickets.filter(function(x){return x.id===id})[0];var v=$('rep-'+id).value.trim();
  if(!v){toast('আগে উত্তর লিখুন');return}t.reply=t.reply?t.reply+'\n'+v:v;toast('✅ উত্তর পাঠানো হয়েছে — সমাধান হলে “সমাধান হয়েছে” চাপুন');renderNav();vSupport()}
@@ -614,12 +565,12 @@ function togglePrio(id){var t=tickets.filter(function(x){return x.id===id})[0];t
 /* ---------- reports ---------- */
 function vReports(){
  $('main').innerHTML='<h2>রিপোর্ট</h2><p class="lead">ব্যবহারকারীদের অভিযোগ যাচাই করে ব্যবস্থা নিন</p>'
- +reports.map(function(r){
+ +(reports.length?reports.map(function(r){
   return '<div class="card"><div class="item"><div class="thumb">🚩</div><div class="grow"><b>'+esc(r.target)+' '+(r.status==='open'?'<span class="pill p-pend">বাকি</span>':r.status==='dismissed'?'<span class="pill p-grey">খারিজ</span>':'<span class="pill p-ok">সমাধান হয়েছে</span>')+(r.status==='open'&&r.priority==='high'?' <span class="pill p-bad">🔴 জরুরি</span>':'')+'</b>'
   +'<div class="meta">'+esc(r.id)+' · রিপোর্ট করেছেন: '+custLink(r.by)+(r.against?' · অভিযুক্ত: '+custLink(r.against):'')+' · '+esc(r.when)+'<br>কারণ: '+esc(r.reason)+'</div>'
   +(r.against&&userByName(r.against)?'<div class="actions"><button class="btn2 small" onclick="openCustomer('+userByName(r.against).id+')">🕵️ অভিযুক্তের ডিটেইলস ও তদন্ত</button></div>':'')
   +(r.status==='open'?'<div class="actions"><button class="btn small" onclick="setReport(\''+r.id+'\',\'done\')">সমাধান করুন ✓</button><button class="ghost small" onclick="setReport(\''+r.id+'\',\'dismissed\')">খারিজ করুন</button></div>':'<div class="actions"><button class="btn2 small" onclick="setReport(\''+r.id+'\',\'open\')">↩️ আবার খুলুন</button></div>')
-  +'</div></div></div>'}).join('');
+  +'</div></div></div>'}).join(''):'<div class="card empty">এখনো কিছু নেই — রিপোর্ট এলে এখানে দেখাবে</div>');
 }
 function setReport(id,st){var r=reports.filter(function(x){return x.id===id})[0];r.status=st;toast(st==='done'?'✅ রিপোর্টের সমাধান হয়েছে':st==='dismissed'?'রিপোর্ট খারিজ করা হয়েছে':'↩️ রিপোর্ট আবার খোলা হয়েছে');vReports()}
 
@@ -659,17 +610,10 @@ function saveCustom(){
 }
 
 /* ---------- OTP centre (email first, low cost) ---------- */
-var otpCfg={emailOn:true,smsOn:false,expiry:5,maxAttempts:5,cooldown:60,dailyCap:1000,usedToday:37,verifiedToday:31};
-try{var oc=JSON.parse(localStorage.getItem('qenzo_admin_otp')||'null');if(oc)for(var ok2 in oc)otpCfg[ok2]=oc[ok2]}catch(e){}
-function saveOtpCfg(){try{localStorage.setItem('qenzo_admin_otp',JSON.stringify(otpCfg))}catch(e){}}
-var otpLog=[
- {time:'আজ, বিকাল ৪:১২',email:'demo.customerra•••@example.com',status:'verified',attempts:1},
- {time:'আজ, বিকাল ৩:৪৮',email:'demo.customerta•••@example.com',status:'sent',attempts:0},
- {time:'আজ, দুপুর ১:০৫',email:'demo.customerna•••@example.com',status:'verified',attempts:2},
- {time:'আজ, সকাল ১১:৩০',email:'demo.customersh•••@example.com',status:'expired',attempts:0},
- {time:'আজ, সকাল ১০:১৪',email:'demo.customerar•••@example.com',status:'verified',attempts:1},
- {time:'গতকাল, রাত ৯:৪২',email:'demo.customersu•••@example.com',status:'failed',attempts:5},
- {time:'গতকাল, সন্ধ্যা ৭:১৮',email:'demo.customerme•••@example.com',status:'verified',attempts:1}];
+var otpCfg={emailOn:true,smsOn:false,expiry:5,maxAttempts:5,cooldown:60,dailyCap:1000,usedToday:0,verifiedToday:0};
+try{var oc=JSON.parse(localStorage.getItem('qenzo_admin_otp')||'null');if(oc)for(var ok2 in oc){if(ok2!=='usedToday'&&ok2!=='verifiedToday')otpCfg[ok2]=oc[ok2]}}catch(e){}
+function saveOtpCfg(){try{var o={};for(var k in otpCfg){if(k!=='usedToday'&&k!=='verifiedToday')o[k]=otpCfg[k]}localStorage.setItem('qenzo_admin_otp',JSON.stringify(o))}catch(e){}}
+var otpLog=[];
 var demoOtp=null,lastOtpAt=0,otpTimer=null;
 function otpPill(s){
  if(s==='verified')return '<span class="pill p-ok">✓ যাচাই হয়েছে</span>';
@@ -687,7 +631,7 @@ function vOtp(){
  +stat(bn(otpCfg.usedToday)+' / '+bn(otpCfg.dailyCap),'আজ পাঠানো OTP (ক্যাপাসিটি)')
  +stat(bn(otpCfg.verifiedToday),'আজ যাচাই সফল ('+bn(rate)+'%)')
  +stat(otpCfg.emailOn?'চালু ✅':'বন্ধ ⛔','ইমেইল OTP')
- +stat('~১২ মিনিট','সাপোর্টে গড় উত্তর (ডেমো)')
+ +stat(bn(openTickets()),'খোলা সাপোর্ট টিকিট')
  +'</div>'
  +'<div class="card"><h3>📦 দৈনিক ক্যাপাসিটি ও খরচ নিয়ন্ত্রণ</h3>'
  +'<div class="meta">আজ ব্যবহৃত <b>'+bn(otpCfg.usedToday)+'</b>টি · বাকি <b>'+bn(Math.max(0,otpCfg.dailyCap-otpCfg.usedToday))+'</b>টি · ক্যাপাসিটির '+bn(pct)+'% ব্যবহৃত</div>'
@@ -713,11 +657,11 @@ function vOtp(){
  +'<button class="btn" '+(otpCfg.emailOn?'':'disabled style="opacity:.45"')+' onclick="sendDemoOtp()">✉️ OTP পাঠান (ডেমো)</button>'
  +'<div id="oDemoOut"></div>'
  +'<p class="meta" style="margin-top:10px">ডেমোতে কোডটা এখানেই দেখানো হচ্ছে যাতে আপনি টেস্ট করতে পারেন। <b>আসল সাইটে কোড শুধু কাস্টমারের মেইলে যাবে</b> — অ্যাডমিন প্যানেলেও দেখা যাবে না। সার্ভার ও ইমেইল সার্ভিস চালু হলেই এটি লাইভ হবে।</p></div></div>'
- +'<div class="card"><h3>🧾 OTP লগ (ডেমো তথ্য)</h3><div class="meta" style="margin-bottom:6px">ইমেইল আংশিক লুকানো — কাস্টমারের গোপনীয়তা রক্ষায়</div>'
- +otpLog.map(function(r){return '<div class="otp-row"><span>✉️ '+esc(r.email)+'</span>'+otpPill(r.status)+'<span class="meta">'+r.time+' · চেষ্টা: '+bn(r.attempts)+' বার</span></div>'}).join('')
+ +'<div class="card"><h3>🧾 OTP লগ</h3><div class="meta" style="margin-bottom:6px">ইমেইল আংশিক লুকানো — কাস্টমারের গোপনীয়তা রক্ষায়</div>'
+ +(otpLog.length?otpLog.map(function(r){return '<div class="otp-row"><span>✉️ '+esc(r.email)+'</span>'+otpPill(r.status)+'<span class="meta">'+r.time+' · চেষ্টা: '+bn(r.attempts)+' বার</span></div>'}).join(''):'<div class="empty">এখনো কিছু নেই — OTP পাঠালে লগ এখানে আসবে</div>')
  +'</div>'
  +'<div class="card"><h3>🎧 ফ্রি সাপোর্ট — খরচ ছাড়াই ভালো সার্ভিস</h3>'
- +'<div class="meta" style="line-height:1.65">OTP না পৌঁছালে কাস্টমারকে ফোন/SMS-এর বদলে <b>সাপোর্ট টিকিট/চ্যাটে</b> আসতে বলা হবে — এটা সম্পূর্ণ ফ্রি। গড় উত্তর সময় এখন ~১২ মিনিট (ডেমো)।<br>খোলা টিকিট: <b>'+bn(openTickets())+'টি</b></div>'
+ +'<div class="meta" style="line-height:1.65">OTP না পৌঁছালে কাস্টমারকে ফোন/SMS-এর বদলে <b>সাপোর্ট টিকিট/চ্যাটে</b> আসতে বলা হবে — এটা সম্পূর্ণ ফ্রি। খোলা টিকিট: <b>'+bn(openTickets())+'টি</b></div>'
  +'<div class="actions"><button class="btn2 small" onclick="show(\'support\')">🎧 সাপোর্ট টিকিটে যান →</button></div></div>';
 }
 function setCap(n){otpCfg.dailyCap=n;saveOtpCfg();toast('✅ দৈনিক ক্যাপাসিটি দিনে '+bn(n)+'টি OTP সেট হয়েছে');vOtp()}
@@ -773,7 +717,7 @@ function verifyDemoOtp(){
 /* ---------- completion checklist (admin first, hosting later) ---------- */
 function vReady(){
  var done=[
-  ['dash','📊 ড্যাশবোর্ড ও চার্ট','সেল, কমিশন, ক্যাটাগরি ও প্রতিদিনের আয় এক নজরে; দ্রুত অ্যাকশন বাটন'],
+  ['dash','📊 ড্যাশবোর্ড','সব হিসাব জিরো থেকে — কাস্টমার, বিজ্ঞাপন, সেল ও কমিশন এক নজরে'],
   ['ads','📢 বিজ্ঞাপন ব্যবস্থাপনা','অনুমোদন / বাতিল / ফিরিয়ে আনা / ফিচার্ড / মুছে ফেলা / খোঁজা'],
   ['users','👥 কাস্টমার ও পুরো ডিটেইলস','সাইন-আপের নাম, ফোন, ইমেইল, জেলা/এলাকা, মাধ্যম, যাচাই অবস্থা, বিজ্ঞাপন, সেল, টিকিট, রিপোর্ট, অ্যাক্টিভিটি, অ্যাডমিন নোট, ব্যান'],
   ['fraud','🕵️ প্রতারণা তদন্ত','ফোন/ইমেইল/নাম দিয়ে খুঁজে বিজ্ঞাপন+রিপোর্ট+টিকিট এক জায়গায়; ঝুঁকির মাত্রা ও ব্যান'],
@@ -788,7 +732,7 @@ function vReady(){
  var server=[
   'অ্যাডমিনে বদলালে মূল ওয়েবসাইটে সত্যিকারের অটোমেটিক আপডেট (ডেটাবেস দরকার)',
   'কাস্টমারের আসল ইমেইলে OTP পাঠানো (ইমেইল সার্ভিস দরকার)',
-  'সবার জন্য স্থায়ী ডেটা — সাইন-আপের কাস্টমার তথ্য, বিজ্ঞাপন, সেল, টিকিট রিলোড/অন্য ডিভাইসেও থাকা (ডেমোতে নমুনা তথ্য)',
+  'সবার জন্য স্থায়ী ডেটা — সাইন-আপের কাস্টমার তথ্য, বিজ্ঞাপন, সেল, টিকিট রিলোড/অন্য ডিভাইসেও থাকা (এখন সব জিরো — আসল কাস্টমার এলে তবেই তথ্য আসবে)',
   'শক্ত লগইন নিরাপত্তা — সার্ভার-সাইড পাসওয়ার্ড, 2FA, সেশন',
   'পেমেন্ট যাচাই ও অটো অনুমোদন (পেমেন্ট গেটওয়ে/মার্চেন্ট API)',
   'প্রোফাইল ও বিজ্ঞাপনের ছবি স্থায়ীভাবে সংরক্ষণ (ফাইল স্টোরেজ)'];
